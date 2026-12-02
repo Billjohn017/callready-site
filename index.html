@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f8f5" />
+  <title>CallReady — Speak with confidence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="CallReady home"><span class="brand-mark">C<span>R</span></span><span>callready<span class="brand-dot">.</span></span></a>
+      <div class="side-label">YOUR SPACE</div>
+      <nav class="nav-list" aria-label="Main navigation">
+        <button class="nav-item active" data-view="home"><span class="nav-icon">⌂</span> Overview</button>
+        <button class="nav-item" data-view="interview"><span class="nav-icon">▤</span> Interview practice <span class="nav-count">12</span></button>
+        <button class="nav-item" data-view="vocabulary"><span class="nav-icon">Aa</span> Vocabulary</button>
+        <button class="nav-item" data-view="progress"><span class="nav-icon">◷</span> My progress</button>
+      </nav>
+      <div class="side-bottom">
+        <div class="help-card"><div class="help-icon">✦</div><strong>Small steps, big confidence.</strong><p>A little practice each day goes a long way.</p><button data-view="interview" class="text-button">Start a practice <span>→</span></button></div>
+        <button class="profile-button"><span class="avatar">G</span><span class="profile-name"><b>Guest learner</b><small>Your practice space</small></span><span class="dots">···</span></button>
+      </div>
+    </aside>
+    <main class="main-area">
+      <header class="topbar"><button class="mobile-menu" id="menuBtn" aria-label="Open menu">☰</button><div class="breadcrumb">Your space <span>/</span> <b id="crumb">Overview</b></div><div class="top-actions"><span class="today" id="today"></span><button class="icon-button" aria-label="Notifications">♧</button><span class="avatar top-avatar">G</span></div></header>
+      <div class="content" id="content"></div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
